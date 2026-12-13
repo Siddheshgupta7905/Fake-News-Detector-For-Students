@@ -1,27 +1,42 @@
+from pathlib import Path
 import streamlit as st
-import pickle
+import joblib
+from preprocess import preprocess_text
 from summarize import summarize_text
 
-# Load model
-model = pickle.load(open("model.pkl", "rb"))
-vectorizer = pickle.load(open("vectorizer.pkl", "rb"))
+st.set_page_config(page_title='Fake News Detector', page_icon='📰')
+st.title('Fake News Detection and Summarization')
+st.caption('Machine learning classification and BART summarization')
 
-st.title("Fake News Detector for Students")
+@st.cache_resource
+def load_model(name):
+    folder = Path(__file__).resolve().parent / 'models'
+    return joblib.load(folder / f'{name}.pkl'), joblib.load(folder / 'vectorizer.pkl')
 
-news_text = st.text_area("Enter News Article")
-
-if st.button("Check News"):
-    if news_text.strip() == "":
-        st.warning("Please enter text")
+choice = st.selectbox('Classification model', ['Decision Tree', 'Logistic Regression'])
+article = st.text_area('Enter news article', height=250)
+include_summary = st.checkbox('Generate summary', value=True)
+if st.button('Analyze news'):
+    if not article.strip():
+        st.warning('Please enter a news article.')
     else:
-        vector = vectorizer.transform([news_text])
-        prediction = model.predict(vector)[0]
-        confidence = model.predict_proba(vector).max() * 100
-
-        st.subheader("Result")
-        st.write(f"**Prediction:** {prediction}")
-        st.write(f"**Confidence:** {confidence:.2f}%")
-
-        if prediction == "REAL":
-            st.subheader("Summary")
-            st.write(summarize_text(news_text))
+        try:
+            model, vectorizer = load_model(choice.lower().replace(' ', '_'))
+            features = vectorizer.transform([preprocess_text(article)])
+            if features.nnz == 0:
+                st.warning('Not enough recognized words to classify this article.')
+            else:
+                prediction = model.predict(features)[0]
+                if prediction == 0:
+                    st.error('Prediction: Fake news')
+                else:
+                    st.success('Prediction: Real news')
+                st.caption('This prediction reflects learned text patterns, not verified facts.')
+                if include_summary:
+                    with st.spinner('Generating summary...'):
+                        st.subheader('Article summary')
+                        st.write(summarize_text(article))
+        except FileNotFoundError:
+            st.error('Model files not found. Run python train.py first.')
+        except Exception as exc:
+            st.error(f'Analysis failed: {exc}')
