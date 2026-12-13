@@ -1,5 +1,151 @@
-text,label
-"This is a real news article about education reforms",REAL
-"Aliens landed in Mumbai yesterday night",FAKE
-"Government announces new scholarship for students",REAL
-"Drinking water turns people invisible",FAKE
+text,label,title,subject,date
+"Government announces new scholarships for college students",REAL,"Student Scholarship Scheme",Education,2026-01-01
+"Aliens landed in Mumbai yesterday night",FAKE,"Aliens in Mumbai",Science,2026-01-01
+"Schools introduce digital learning platforms for students",REAL,"Digital Learning",Education,2026-01-02
+"Drinking water turns people invisible",FAKE,"Invisible Humans",Science,2026-01-02
+"Indian Railways introduces additional passenger trains",REAL,"New Passenger Trains",Transport,2026-01-03
+"Scientists discover a tree that grows smartphones",FAKE,"Smartphone Tree",Technology,2026-01-03
+"Municipal authorities launch a cleanliness campaign",REAL,"City Cleanliness Drive",Environment,2026-01-04
+"Eating chocolate allows humans to fly",FAKE,"Flying Humans",Health,2026-01-04
+"Universities introduce new artificial intelligence courses",REAL,"AI Courses",Education,2026-01-05
+"Moon will disappear permanently next Monday",FAKE,"Moon Disappearance",Science,2026-01-05
+"Hospitals organize free health checkup camps",REAL,"Free Health Camps",Health,2026-01-06
+"Mobile phones can charge using human thoughts",FAKE,"Mind Charging",Technology,2026-01-06
+"Farmers receive training in modern irrigation techniques",REAL,"Agricultural Training",Agriculture,2026-01-07
+"Scientists confirm that Earth is made of cheese",FAKE,"Cheese Planet",Science,2026-01-07
+"Local authorities improve road safety measures",REAL,"Road Safety Initiative",Transport,2026-01-08
+"Government distributes flying cars to every citizen",FAKE,"Free Flying Cars",Politics,2026-01-08
+"Students participate in a national coding competition",REAL,"Coding Competition",Education,2026-01-09
+"Eating bananas can increase human height overnight",FAKE,"Instant Height Growth",Health,2026-01-09
+"Technology companies invest in renewable energy projects",REAL,"Renewable Energy Investment",Technology,2026-01-10
+"An application can predict the exact date of every person's death",FAKE,"Death Prediction App",Technology,2026-01-10
+"Researchers develop improved solar panel technology",REAL,"Solar Panel Research",Science,2026-01-11
+"Sunlight will become unavailable for three months",FAKE,"Sunlight Disappears",Science,2026-01-11
+"Public libraries introduce online book reservation services",REAL,"Digital Library Services",Education,2026-01-12
+"Reading one book makes a person fluent in every language",FAKE,"Instant Language Learning",Education,2026-01-12
+"Banks introduce additional security features for online transactions",REAL,"Banking Security",Finance,2026-01-13
+"Every bank account will receive one crore rupees tomorrow",FAKE,"Free Bank Money",Finance,2026-01-13
+"Doctors recommend regular exercise for better heart health",REAL,"Heart Health Awareness",Health,2026-01-14
+"Sleeping for ten minutes cures every disease",FAKE,"Universal Sleep Cure",Health,2026-01-14
+"City authorities expand public bus services",REAL,"Bus Service Expansion",Transport,2026-01-15
+"New buses can travel from Mumbai to London in five minutes",FAKE,"Superfast Bus",Transport,2026-01-15
+"Colleges organize workshops on cybersecurity awareness",REAL,"Cybersecurity Workshop",Education,2026-01-16
+"Changing your password increases your internet speed ten times",FAKE,"Password Speed Trick",Technology,2026-01-16
+"Environmental groups organize tree plantation drives",REAL,"Tree Plantation Drive",Environment,2026-01-17
+"Planting a single tree can stop global warming immediately",FAKE,"Instant Climate Solution",Environment,2026-01-17
+"Government departments introduce online document verification",REAL,"Digital Verification",Politics,2026-01-18
+"Citizens can obtain passports by sending a social media message",FAKE,"Instant Passport Scheme",Politics,2026-01-18
+"Researchers study the effects of air pollution on human health",REAL,"Air Pollution Research",Science,2026-01-19
+"Breathing through a straw prevents all air pollution effects",FAKE,"Pollution Cure",Health,2026-01-19
+"Local businesses adopt digital payment systems",REAL,"Digital Payments",Business,2026-01-20
+"Scanning any QR code automatically doubles your money",FAKE,"Money Doubling QR",Finance,2026-01-20
+"Sports authorities organize intercollege tournaments",REAL,"College Sports Tournament",Sports,2026-01-21
+"Cricket players can now score runs without hitting the ball or running",FAKE,"New Cricket Rule",Sports,2026-01-21
+"Weather departments issue heavy rainfall advisories",REAL,"Rainfall Advisory",Weather,2026-01-22
+"Scientists predict chocolate rain across India",FAKE,"Chocolate Rain",Weather,2026-01-22
+"Engineering students develop low cost robotic systems",REAL,"Student Robotics Project",Technology,2026-01-23
+"Robots have secretly replaced every government employee",FAKE,"Robot Government",Technology,2026-01-23
+"Schools conduct awareness programs on healthy eating",REAL,"Nutrition Awareness",Health,2026-01-24
+"Eating only ice cream guarantees permanent weight loss",FAKE,"Ice Cream Diet",Health,2026-01-24
+"Metro authorities improve station accessibility facilities",REAL,"Metro Accessibility",Transport,2026-01-25
+"Mumbai Metro will begin underwater services to America",FAKE,"Underwater Metro",Transport,2026-01-25
+"Educational institutions offer career guidance sessions",REAL,"Career Guidance",Education,2026-01-26
+"Students can receive engineering degrees without attending classes or examinations",FAKE,"Free Engineering Degrees",Education,2026-01-26
+"Scientists develop methods to improve water purification",REAL,"Water Purification Research",Science,2026-01-27
+"Adding sugar to seawater instantly makes it safe to drink",FAKE,"Seawater Sugar Trick",Science,2026-01-27
+"Companies introduce internship programs for graduates",REAL,"Graduate Internships",Business,2026-01-28
+"Every graduate will automatically receive a government job tomorrow",FAKE,"Guaranteed Government Jobs",Politics,2026-01-28
+"Health authorities encourage vaccination awareness",REAL,"Vaccination Awareness",Health,2026-01-29
+"Watching television for one hour provides immunity against all viruses",FAKE,"Television Immunity",Health,2026-01-29
+"Municipal corporations introduce waste segregation programs",REAL,"Waste Management",Environment,2026-01-30
+"Plastic waste turns into gold when exposed to sunlight",FAKE,"Plastic Into Gold",Science,2026-01-30
+"Universities conduct research on machine learning applications",REAL,"Machine Learning Research",Technology,2026-01-31
+"Artificial intelligence can transfer human memories into calculators",FAKE,"Memory Transfer",Technology,2026-01-31
+"Government agencies promote financial literacy among students",REAL,"Financial Literacy",Finance,2026-02-01
+"Keeping currency notes under a pillow doubles their value",FAKE,"Currency Doubling",Finance,2026-02-01
+"Farmers adopt soil testing to improve crop production",REAL,"Soil Testing",Agriculture,2026-02-02
+"Farmers discover seeds that grow fully mature crops in one minute",FAKE,"Instant Crops",Agriculture,2026-02-02
+"Public hospitals expand emergency medical services",REAL,"Emergency Healthcare",Health,2026-02-03
+"Scientists invent a medicine that makes humans immortal",FAKE,"Immortality Medicine",Health,2026-02-03
+"Railway stations install improved passenger information displays",REAL,"Railway Information Systems",Transport,2026-02-04
+"Indian trains can now travel without tracks",FAKE,"Trackless Trains",Transport,2026-02-04
+"Students participate in environmental awareness campaigns",REAL,"Environmental Awareness",Education,2026-02-05
+"Switching off a light for one minute removes all carbon dioxide from Earth",FAKE,"Instant Carbon Removal",Environment,2026-02-05
+"Researchers investigate sustainable battery technologies",REAL,"Battery Research",Technology,2026-02-06
+"Ordinary batteries can power entire cities for a century",FAKE,"Infinite Battery",Technology,2026-02-06
+"Local markets introduce measures to reduce plastic usage",REAL,"Plastic Reduction",Environment,2026-02-07
+"Plastic bags become edible after freezing overnight",FAKE,"Edible Plastic",Health,2026-02-07
+"Educational platforms offer online programming courses",REAL,"Online Programming Courses",Education,2026-02-08
+"Downloading a programming application instantly makes users software engineers",FAKE,"Instant Software Engineer",Education,2026-02-08
+"Doctors advise people to maintain balanced diets",REAL,"Balanced Diet Advice",Health,2026-02-09
+"Drinking five cups of coffee eliminates the need for sleep forever",FAKE,"No Sleep Coffee",Health,2026-02-09
+"Businesses adopt cloud computing for data management",REAL,"Cloud Computing Adoption",Business,2026-02-10
+"Cloud computing stores computer files inside actual rain clouds",FAKE,"Files In Rain Clouds",Technology,2026-02-10
+"Sports academies introduce training programs for young athletes",REAL,"Youth Sports Training",Sports,2026-02-11
+"New sports shoes allow runners to break the sound barrier",FAKE,"Supersonic Shoes",Sports,2026-02-11
+"Scientists study ocean temperatures and climate patterns",REAL,"Ocean Climate Research",Science,2026-02-12
+"The Indian Ocean will completely freeze tomorrow",FAKE,"Frozen Indian Ocean",Weather,2026-02-12
+"Government launches awareness campaigns about online fraud",REAL,"Online Fraud Awareness",Politics,2026-02-13
+"Forwarding a message to ten friends prevents all cyberattacks",FAKE,"Cyberattack Protection Message",Technology,2026-02-13
+"Colleges organize technical festivals for engineering students",REAL,"Engineering Technical Festival",Education,2026-02-14
+"All engineering examinations have been permanently cancelled worldwide",FAKE,"Engineering Exams Cancelled",Education,2026-02-14
+"Researchers develop tools for detecting online misinformation",REAL,"Misinformation Detection",Technology,2026-02-15
+"A new website can read the thoughts of every internet user",FAKE,"Mind Reading Website",Technology,2026-02-15
+"Traffic police conduct road safety awareness campaigns",REAL,"Traffic Awareness",Transport,2026-02-16
+"Wearing sunglasses allows drivers to ignore traffic signals legally",FAKE,"Traffic Signal Exemption",Transport,2026-02-16
+"Public parks introduce improved walking and exercise facilities",REAL,"Public Park Development",Health,2026-02-17
+"Walking backwards reverses human aging",FAKE,"Reverse Aging Walk",Health,2026-02-17
+"Government agencies support small business development programs",REAL,"Small Business Support",Business,2026-02-18
+"Registering a business guarantees unlimited government funding",FAKE,"Unlimited Business Funding",Finance,2026-02-18
+"Schools introduce practical science experiments in classrooms",REAL,"Practical Science Education",Education,2026-02-19
+"Students discover that gravity stops working inside classrooms",FAKE,"Classroom Gravity Failure",Science,2026-02-19
+"Researchers develop improved flood monitoring systems",REAL,"Flood Monitoring Technology",Environment,2026-02-20
+"Mobile applications can stop floods by pressing a button",FAKE,"Flood Control App",Technology,2026-02-20
+"Banks encourage customers to use secure authentication methods",REAL,"Secure Authentication",Finance,2026-02-21
+"Entering a secret PIN at an ATM produces unlimited cash",FAKE,"Unlimited ATM Cash",Finance,2026-02-21
+"Farmers receive information about seasonal weather conditions",REAL,"Agricultural Weather Advisory",Agriculture,2026-02-22
+"Farmers can control rainfall using television remote controls",FAKE,"Remote Controlled Rain",Agriculture,2026-02-22
+"Healthcare workers conduct blood donation camps",REAL,"Blood Donation Camp",Health,2026-02-23
+"Drinking tomato juice completely replaces human blood",FAKE,"Blood Replacement Juice",Health,2026-02-23
+"Software companies provide training in emerging technologies",REAL,"Technology Training",Technology,2026-02-24
+"Installing Python automatically creates profitable software companies",FAKE,"Automatic Software Business",Technology,2026-02-24
+"Municipal authorities repair damaged roads and footpaths",REAL,"Road Maintenance",Transport,2026-02-25
+"Roads repair themselves when drivers honk three times",FAKE,"Self Repairing Roads",Transport,2026-02-25
+"Universities organize seminars on entrepreneurship",REAL,"Entrepreneurship Seminar",Education,2026-02-26
+"Attending one business seminar guarantees billionaire status",FAKE,"Guaranteed Billionaire",Business,2026-02-26
+"Scientists investigate methods for reducing industrial emissions",REAL,"Industrial Emissions Research",Science,2026-02-27
+"Factories can eliminate pollution by playing classical music",FAKE,"Music Pollution Solution",Environment,2026-02-27
+"Sports clubs introduce fitness programs for beginners",REAL,"Beginner Fitness Programs",Sports,2026-02-28
+"Watching cricket matches burns more calories than running a marathon",FAKE,"Cricket Weight Loss",Sports,2026-02-28
+"Local authorities install additional drinking water facilities",REAL,"Public Drinking Water",Health,2026-03-01
+"Drinking mineral water allows humans to breathe underwater",FAKE,"Underwater Breathing Water",Health,2026-03-01
+"Educational institutions encourage students to undertake research projects",REAL,"Student Research Projects",Education,2026-03-02
+"Submitting a blank research paper guarantees a doctorate degree",FAKE,"Instant Doctorate",Education,2026-03-02
+"Technology firms develop applications for language translation",REAL,"Translation Applications",Technology,2026-03-03
+"A smartphone application can translate every animal's thoughts",FAKE,"Animal Mind Translator",Technology,2026-03-03
+"Government departments introduce digital public services",REAL,"Digital Public Services",Politics,2026-03-04
+"Sending an email to the government removes all personal taxes",FAKE,"Tax Removal Email",Politics,2026-03-04
+"Environmental organizations promote water conservation",REAL,"Water Conservation",Environment,2026-03-05
+"Turning off a tap for five seconds creates a new river",FAKE,"Instant River Creation",Environment,2026-03-05
+"Researchers study the impact of screen time on sleep quality",REAL,"Screen Time Research",Science,2026-03-06
+"Keeping a smartphone under a pillow increases intelligence overnight",FAKE,"Smartphone Intelligence Boost",Technology,2026-03-06
+"Colleges conduct placement preparation sessions for final year students",REAL,"Placement Preparation",Education,2026-03-07
+"Every student attending a placement session receives a crore salary package",FAKE,"Guaranteed Crore Salary",Education,2026-03-07
+"Financial institutions promote responsible saving habits",REAL,"Saving Awareness",Finance,2026-03-08
+"Depositing ten rupees guarantees a million rupees within an hour",FAKE,"Instant Millionaire Scheme",Finance,2026-03-08
+"Scientists explore applications of artificial intelligence in healthcare",REAL,"AI Healthcare Research",Science,2026-03-09
+"Artificial intelligence can cure broken bones through a video call",FAKE,"AI Bone Healing",Health,2026-03-09
+"Transport departments introduce measures to improve passenger safety",REAL,"Passenger Safety",Transport,2026-03-10
+"Seat belts allow passengers to survive any accident without injury",FAKE,"Magical Seat Belts",Transport,2026-03-10
+"Farmers participate in workshops on organic farming practices",REAL,"Organic Farming Workshop",Agriculture,2026-03-11
+"Organic vegetables can grow without soil water or sunlight",FAKE,"Impossible Organic Farming",Agriculture,2026-03-11
+"Universities expand access to digital educational resources",REAL,"Digital Education Resources",Education,2026-03-12
+"Downloading a textbook transfers its entire knowledge into the brain",FAKE,"Instant Knowledge Transfer",Education,2026-03-12
+"Medical researchers investigate improved diagnostic techniques",REAL,"Medical Diagnostics Research",Health,2026-03-13
+"A mirror can diagnose and cure every human disease",FAKE,"Medical Magic Mirror",Health,2026-03-13
+"Companies organize workshops on workplace communication skills",REAL,"Communication Workshop",Business,2026-03-14
+"Speaking one secret word guarantees selection in every job interview",FAKE,"Secret Interview Word",Business,2026-03-14
+"Researchers develop energy efficient computing systems",REAL,"Energy Efficient Computing",Technology,2026-03-15
+"Computers can operate permanently without any source of energy",FAKE,"Infinite Computer Power",Technology,2026-03-15
+"Community organizations conduct educational programs for children",REAL,"Community Education",Education,2026-03-16
+"Children can learn every school subject by sleeping on textbooks",FAKE,"Sleep Learning Trick",Education,2026-03-16
